@@ -25,6 +25,7 @@ dependencies {
     // https://github.com/simple-http/simple-http
     implementation 'com.simple-http:simple-http:1.4'
     implementation 'org.slf4j:slf4j-jdk14:2.0.3'
+    implementation 'org.apache.commons:commons-collections4:4.5.0'
 }
 
 ext {
